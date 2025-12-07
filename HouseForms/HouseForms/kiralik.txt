@@ -1,0 +1,2 @@
+11112 // rent -- 3 -- 278 -- 75 -- izmit -- True -- garden -- Wednesday, June 8, 1994 -- 15000 -- 5000 
+11114 // rent -- 4 -- 39 -- 150 -- japon parki -- False -- garden -- Tuesday, July 20, 2010 -- 30000 -- 10000 

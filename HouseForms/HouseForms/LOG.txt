@@ -1,0 +1,271 @@
+11112 // [Monday, May 27, 2024] - CREATE - Ev Oluşturuldu
+11112 // [Monday, May 27, 2024] - UPDATE - Kiralık Eve Dönüştürüldü
+11113 // [Monday, May 27, 2024] - CREATE - Ev Oluşturuldu
+11113 // [Monday, May 27, 2024] - UPDATE - Satılık Eve Dönüştürüldü
+11114 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11114 // [Tuesday, May 28, 2024] - UPDATE - Kiralık Eve Dönüştürüldü
+11115 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11115 // [Tuesday, May 28, 2024] - UPDATE - Satılık Eve Dönüştürüldü
+11115 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11113
+11113 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11116 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11116 // [Tuesday, May 28, 2024] - UPDATE - Kiralık Eve Dönüştürüldü
+11116 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11112
+11112 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11117 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11117 // [Tuesday, May 28, 2024] - UPDATE - Kiralık Eve Dönüştürüldü
+11117 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11114
+11114 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11118 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11118 // [Tuesday, May 28, 2024] - UPDATE - Satılık Eve Dönüştürüldü
+11118 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11113
+11113 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11119 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11119 // [Tuesday, May 28, 2024] - UPDATE - Kiralık Eve Dönüştürüldü
+11119 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11112
+11112 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11120 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11120 // [Tuesday, May 28, 2024] - UPDATE - Kiralık Eve Dönüştürüldü
+11120 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11114
+11114 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11121 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11121 // [Tuesday, May 28, 2024] - UPDATE - Satılık Eve Dönüştürüldü
+11121 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11113
+11113 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11122 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11122 // [Tuesday, May 28, 2024] - UPDATE - Kiralık Eve Dönüştürüldü
+11122 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11112
+11112 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11123 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11123 // [Tuesday, May 28, 2024] - UPDATE - Kiralık Eve Dönüştürüldü
+11123 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11114
+11114 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11124 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11124 // [Tuesday, May 28, 2024] - UPDATE - Satılık Eve Dönüştürüldü
+11124 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11113
+11113 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11125 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11125 // [Tuesday, May 28, 2024] - UPDATE - Kiralık Eve Dönüştürüldü
+11125 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11112
+11112 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11126 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11126 // [Tuesday, May 28, 2024] - UPDATE - Kiralık Eve Dönüştürüldü
+11126 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11114
+11114 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11114 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11127 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11127 // [Tuesday, May 28, 2024] - UPDATE - Satılık Eve Dönüştürüldü
+11127 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11113
+11113 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11128 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11128 // [Tuesday, May 28, 2024] - UPDATE - Kiralık Eve Dönüştürüldü
+11128 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11112
+11112 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11129 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11129 // [Tuesday, May 28, 2024] - UPDATE - Kiralık Eve Dönüştürüldü
+11129 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11114
+11114 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11130 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11130 // [Tuesday, May 28, 2024] - UPDATE - Satılık Eve Dönüştürüldü
+11130 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11113
+11113 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11131 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11131 // [Tuesday, May 28, 2024] - UPDATE - Kiralık Eve Dönüştürüldü
+11131 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11112
+11112 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11132 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11132 // [Tuesday, May 28, 2024] - UPDATE - Kiralık Eve Dönüştürüldü
+11132 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11114
+11114 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11133 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11133 // [Tuesday, May 28, 2024] - UPDATE - Satılık Eve Dönüştürüldü
+11133 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11113
+11113 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11134 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11134 // [Tuesday, May 28, 2024] - UPDATE - Kiralık Eve Dönüştürüldü
+11134 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11112
+11112 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11135 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11135 // [Tuesday, May 28, 2024] - UPDATE - Kiralık Eve Dönüştürüldü
+11135 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11114
+11114 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11136 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11136 // [Tuesday, May 28, 2024] - UPDATE - Satılık Eve Dönüştürüldü
+11136 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11113
+11113 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11137 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11137 // [Tuesday, May 28, 2024] - UPDATE - Kiralık Eve Dönüştürüldü
+11137 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11112
+11112 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11138 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11138 // [Tuesday, May 28, 2024] - UPDATE - Kiralık Eve Dönüştürüldü
+11138 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11114
+11114 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11139 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11139 // [Tuesday, May 28, 2024] - UPDATE - Satılık Eve Dönüştürüldü
+11139 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11113
+11113 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11140 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11140 // [Tuesday, May 28, 2024] - UPDATE - Kiralık Eve Dönüştürüldü
+11140 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11112
+11112 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11141 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11141 // [Tuesday, May 28, 2024] - UPDATE - Kiralık Eve Dönüştürüldü
+11141 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11114
+11114 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11142 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11142 // [Tuesday, May 28, 2024] - UPDATE - Satılık Eve Dönüştürüldü
+11142 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11113
+11113 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11143 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11143 // [Tuesday, May 28, 2024] - UPDATE - Kiralık Eve Dönüştürüldü
+11143 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11112
+11112 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11144 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11144 // [Tuesday, May 28, 2024] - UPDATE - Kiralık Eve Dönüştürüldü
+11144 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11114
+11114 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11145 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11145 // [Tuesday, May 28, 2024] - UPDATE - Satılık Eve Dönüştürüldü
+11145 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11113
+11113 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11146 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11146 // [Tuesday, May 28, 2024] - UPDATE - Satılık Eve Dönüştürüldü
+11146 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11113
+11113 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11147 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11147 // [Tuesday, May 28, 2024] - UPDATE - Kiralık Eve Dönüştürüldü
+11147 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11112
+11112 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11148 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11148 // [Tuesday, May 28, 2024] - UPDATE - Kiralık Eve Dönüştürüldü
+11148 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11114
+11114 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11149 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11149 // [Tuesday, May 28, 2024] - UPDATE - Kiralık Eve Dönüştürüldü
+11149 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11112
+11112 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11150 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11150 // [Tuesday, May 28, 2024] - UPDATE - Kiralık Eve Dönüştürüldü
+11150 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11114
+11114 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11151 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11151 // [Tuesday, May 28, 2024] - UPDATE - Satılık Eve Dönüştürüldü
+11151 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11113
+11113 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11152 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11152 // [Tuesday, May 28, 2024] - UPDATE - Kiralık Eve Dönüştürüldü
+11152 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11112
+11112 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11153 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11153 // [Tuesday, May 28, 2024] - UPDATE - Kiralık Eve Dönüştürüldü
+11153 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11114
+11114 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11154 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11154 // [Tuesday, May 28, 2024] - UPDATE - Satılık Eve Dönüştürüldü
+11154 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11113
+11113 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11155 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11155 // [Tuesday, May 28, 2024] - UPDATE - Kiralık Eve Dönüştürüldü
+11155 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11112
+11112 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11156 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11156 // [Tuesday, May 28, 2024] - UPDATE - Kiralık Eve Dönüştürüldü
+11156 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11114
+11114 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11157 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11157 // [Tuesday, May 28, 2024] - UPDATE - Satılık Eve Dönüştürüldü
+11157 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11113
+11113 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11158 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11158 // [Tuesday, May 28, 2024] - UPDATE - Kiralık Eve Dönüştürüldü
+11158 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11112
+11112 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11159 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11159 // [Tuesday, May 28, 2024] - UPDATE - Kiralık Eve Dönüştürüldü
+11159 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11114
+11114 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11160 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11160 // [Tuesday, May 28, 2024] - UPDATE - Satılık Eve Dönüştürüldü
+11160 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11113
+11113 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11161 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11161 // [Tuesday, May 28, 2024] - UPDATE - Kiralık Eve Dönüştürüldü
+11161 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11112
+11112 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11162 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11162 // [Tuesday, May 28, 2024] - UPDATE - Kiralık Eve Dönüştürüldü
+11162 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11114
+11114 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11163 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11163 // [Tuesday, May 28, 2024] - UPDATE - Satılık Eve Dönüştürüldü
+11163 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11113
+11113 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11164 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11164 // [Tuesday, May 28, 2024] - UPDATE - Kiralık Eve Dönüştürüldü
+11164 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11112
+11112 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11165 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11165 // [Tuesday, May 28, 2024] - UPDATE - Kiralık Eve Dönüştürüldü
+11165 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11114
+11114 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11166 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11166 // [Tuesday, May 28, 2024] - UPDATE - Satılık Eve Dönüştürüldü
+11166 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11113
+11113 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11167 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11167 // [Tuesday, May 28, 2024] - UPDATE - Kiralık Eve Dönüştürüldü
+11167 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11112
+11112 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11168 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11168 // [Tuesday, May 28, 2024] - UPDATE - Kiralık Eve Dönüştürüldü
+11168 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11114
+11114 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11169 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11169 // [Tuesday, May 28, 2024] - UPDATE - Satılık Eve Dönüştürüldü
+11169 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11113
+11113 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11170 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11170 // [Tuesday, May 28, 2024] - UPDATE - Kiralık Eve Dönüştürüldü
+11170 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11112
+11112 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11171 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11171 // [Tuesday, May 28, 2024] - UPDATE - Kiralık Eve Dönüştürüldü
+11171 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11114
+11114 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11172 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11172 // [Tuesday, May 28, 2024] - UPDATE - Satılık Eve Dönüştürüldü
+11172 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11113
+11113 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11173 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11173 // [Tuesday, May 28, 2024] - UPDATE - Kiralık Eve Dönüştürüldü
+11173 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11112
+11112 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11174 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11174 // [Tuesday, May 28, 2024] - UPDATE - Kiralık Eve Dönüştürüldü
+11174 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11114
+11114 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11175 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11175 // [Tuesday, May 28, 2024] - UPDATE - Satılık Eve Dönüştürüldü
+11175 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11113
+11113 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11176 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11176 // [Tuesday, May 28, 2024] - UPDATE - Kiralık Eve Dönüştürüldü
+11176 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11112
+11112 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11177 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11177 // [Tuesday, May 28, 2024] - UPDATE - Kiralık Eve Dönüştürüldü
+11177 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11114
+11114 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11178 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11178 // [Tuesday, May 28, 2024] - UPDATE - Satılık Eve Dönüştürüldü
+11178 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11113
+11113 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11179 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11179 // [Tuesday, May 28, 2024] - UPDATE - Kiralık Eve Dönüştürüldü
+11179 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11112
+11112 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
+11180 // [Tuesday, May 28, 2024] - CREATE - Ev Oluşturuldu
+11180 // [Tuesday, May 28, 2024] - UPDATE - Kiralık Eve Dönüştürüldü
+11180 // [Tuesday, May 28, 2024] - UPDATE - Emlak Numarası Değiştirildi, Yeni Numara: 11114
+11114 // [Tuesday, May 28, 2024] - UPDATE - Durum Değiştirildi
